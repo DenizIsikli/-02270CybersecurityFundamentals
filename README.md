@@ -1,4 +1,4 @@
-# -02270CybersecurityFundamentals
+# 02270-CybersecurityFundamentals
 
 | Topics                                         |
 |------------------------------------------------|
